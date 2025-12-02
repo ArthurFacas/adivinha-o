@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="adve.css">
+</head>
+<body>
+    <h1>Pontuação</h1>
+     <h2>Os jogadores escolhem o número de chutes</h2>
+     <h2>A pontuação vai de 0 a 100</h2>
+     <h2>Portanto é só dividir 100 pelo número de rodadas que escolherem</h2>
+     <h2>Exemplo: 3 rodadas,  100/3</h2>
+     <h2>Cada rodada vale 33 pontos</h2>
+     <h3> Você só recebe os pontos das rodadas restantes e da atual, cada chute é uma perda!</h3>
+
+     <p>Fique com um caderno para anotar porque ainda não temos um placar</p>
+     <p>Talvez na próxima atualização</p>
+     
+
+     <label for="rodadas"><h2>Digite o número de rodadas:</h2></label>
+     <input type="text" id="rodadas">
+
+     <button onclick="comecarjogo()">Começar Jogo</button>
+
+     <script>
+        function comecarjogo()
+       {
+             const numrodadas = document.getElementById("rodadas").value;
+
+             window.location.href =`adv.html?tentativas=${numrodadas}`;
+        }
+    </script>
+</body>
+</html>
