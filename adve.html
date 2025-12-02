@@ -16,17 +16,33 @@
      <h3> Você só recebe os pontos das rodadas restantes e da atual, cada chute é uma perda!</h3>
 
      <p>Fique com um caderno para anotar porque ainda não temos um placar</p>
-     <p>Talvez na próxima atualização</p>
+     <p style="color: green;"id="pontos"></p>
      
 
      <label for="rodadas"><h2>Digite o número de rodadas:</h2></label>
      <input type="text" id="rodadas">
+
+     
+
+     <script>
+        
+
+        document.getElementById("rodadas").addEventListener("blur", (evento) =>{
+             const numrodadas = document.getElementById("rodadas").value;
+             const valorbase = 100/numrodadas;
+            document.getElementById("pontos").innerText = "Suas rodadas valem: "+ valorbase+ " pontos";
+        })
+       
+     </script>
+
+     
 
      <button onclick="comecarjogo()">Começar Jogo</button>
 
      <script>
         function comecarjogo()
        {
+             
              const numrodadas = document.getElementById("rodadas").value;
 
              window.location.href =`adv.html?tentativas=${numrodadas}`;
